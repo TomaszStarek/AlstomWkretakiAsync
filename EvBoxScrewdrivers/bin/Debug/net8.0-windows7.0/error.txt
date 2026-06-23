@@ -1,0 +1,8 @@
+SN2604JP000001>0>BłądGetWipIddla:SN2604JP000001,[{"propertyName":"SerialNumber","errorMessage":"TheSerialNumberprovidedisinvalid","errorCode":"400","attemptedValue":"","customState":""}]
+SN2604JP00001>17553888>BłądzapytaniaOkToStart,{"attemptedValue":"","customState":"","errorCode":"400","errorMessage":"Novalidstartableroutestepwasfoundfortheresource.InQueuefor:ALSTOM251124-100/OBA","propertyName":""}
+DTR2000063857-IS-999999-2542>13624157>BłądzapytaniaOkToStart,{"attemptedValue":"","customState":"","errorCode":"400","errorMessage":"WIP'DTR2000063857-IS-999999-2542'hasfailedpre-startvalidation,asitsplannedorder'sstatus(OnHold)mustbeinavalidstatus.","propertyName":""}
+DTR2000052533-IS-999999-2516>10255716>BłądzapytaniaOkToStart,{"attemptedValue":"","customState":"","errorCode":"400","errorMessage":"CannotstartoperationbecauseWIPisinqueueindifferentroutestep","propertyName":""}
+DTR2000052534-IS-999999-2516>11466719>BłądzapytaniaOkToStart,{"attemptedValue":"","customState":"","errorCode":"400","errorMessage":"CannotstartoperationbecauseWIPisinqueueindifferentroutestep","propertyName":""}
+DTR2000078644-IS-999999-2516>11466724>BłądStartWipdla:78644_P05,{"attemptedValue":"","customState":"","errorCode":"400","errorMessage":"CannotstartoperationbecauseWIPisinqueueindifferentroutestep","propertyName":""}
+jisajd>0>BłądGetWipIddla:jisajd,[{"propertyName":"SerialNumber","errorMessage":"TheSerialNumberprovidedisinvalid","errorCode":"400","attemptedValue":"","customState":""}]
+sn2604JP000001>0>BłądGetWipIddla:sn2604JP000001,[{"propertyName":"SerialNumber","errorMessage":"TheSerialNumberprovidedisinvalid","errorCode":"400","attemptedValue":"","customState":""}]

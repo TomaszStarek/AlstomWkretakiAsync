@@ -1,0 +1,109 @@
+﻿<Window x:Class="EvBoxScrewdrivers.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:EvBoxScrewdrivers"
+        mc:Ignorable="d"
+       Title="Aplikacja wkrętak" Height="850" Width="1250" Closing="Window_Closing" Loaded="Window_Loaded" WindowState="Maximized">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250*"/>
+            <ColumnDefinition Width="313*"/>
+            <ColumnDefinition Width="238*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="7*"/>
+            <RowDefinition Height="48*"/>
+            <RowDefinition Height="43*"/>
+            <RowDefinition Height="12*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="26*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="40*"/>
+            <RowDefinition Height="40*"/>
+
+
+            <RowDefinition Height="100*"/>
+        </Grid.RowDefinitions>
+        <Button x:Name="button" Content="RESET" Margin="36,25,36,0" Click="button_Click" Grid.Row="35" Height="43" Grid.Column="2" VerticalAlignment="Top"/>
+        <Label x:Name="labelPodajBarcode" Grid.Row="1"  Content="Podaj barkod:" Margin="25,0,2,42" FontSize="20" Grid.RowSpan="2"/>
+        <TextBox x:Name="textBoxBarcode" Grid.Row="2" TextWrapping="Wrap" FontSize="22" Margin="25,1,5,1" KeyDown="OnKeyDownHandlerBarcode" />
+
+
+        <Label x:Name="labelScrew1" Grid.Column="1" Content="Śruba 1 OK"  Grid.Row="4" Background="#FF37E214"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew2" Grid.Column="1" Content="Śruba 2 OK"  Grid.Row="5" Background="#FF37E214"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew3" Grid.Column="1" Content="Śruba 3 OK"  Grid.Row="6" Background="#FF37E214"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew4" Grid.Column="1" Content="Śruba 4 OK"  Grid.Row="7" Background="#FF37E214"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew5" Grid.Column="1" Content="Śruba 5 OK"  Grid.Row="8" Background="#FF37E214"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew6" Grid.Column="1" Content="Śruba 6 OK"  Grid.Row="9" Background="#FF37E214"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew7" Grid.Column="1" Content="Śruba 7 OK"  Grid.Row="10" Background="#FF37E214"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew8" Grid.Column="1" Content="Śruba 8 OK"  Grid.Row="11" Background="#FF37E214"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew9" Grid.Column="1" Content="Śruba 9 OK"  Grid.Row="12" Background="#FF37E214"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew10" Grid.Column="1" Content="Śruba 10 czeka na wkręcenie"  Grid.Row="13" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew11" Grid.Column="1" Content="Śruba 11 czeka na wkręcenie"  Grid.Row="14" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew12" Grid.Column="1" Content="Śruba 12 czeka na wkręcenie"  Grid.Row="15" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew13" Grid.Column="1" Content="Śruba 13 czeka na wkręcenie"  Grid.Row="16" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew14" Grid.Column="1" Content="Śruba 14 czeka na wkręcenie"  Grid.Row="17" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew15" Grid.Column="1" Content="Śruba 15 czeka na wkręcenie"  Grid.Row="18" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew16" Grid.Column="1" Content="Śruba 16 czeka na wkręcenie"  Grid.Row="19" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew17" Grid.Column="1" Content="Śruba 17 czeka na wkręcenie"  Grid.Row="20" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew18" Grid.Column="1" Content="Śruba 18 czeka na wkręcenie"  Grid.Row="21" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew19" Grid.Column="1" Content="Śruba 19 czeka na wkręcenie"  Grid.Row="22" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew20" Grid.Column="1" Content="Śruba 20 czeka na wkręcenie"  Grid.Row="23" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew21" Grid.Column="1" Content="Śruba 21 czeka na wkręcenie"  Grid.Row="24" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew22" Grid.Column="1" Content="Śruba 22 czeka na wkręcenie"  Grid.Row="25" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew23" Grid.Column="1" Content="Śruba 23 czeka na wkręcenie"  Grid.Row="26" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew24" Grid.Column="1" Content="Śruba 24 czeka na wkręcenie"  Grid.Row="27" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew25" Grid.Column="1" Content="Śruba 25 czeka na wkręcenie"  Grid.Row="28" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew26" Grid.Column="1" Content="Śruba 26 czeka na wkręcenie"  Grid.Row="29" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew27" Grid.Column="1" Content="Śruba 27 czeka na wkręcenie"  Grid.Row="30" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+        <Label x:Name="labelScrew28" Grid.Column="1" Content="Śruba 28 czeka na wkręcenie"  Grid.Row="31" Background="#FFE4F1E1"  HorizontalContentAlignment="Center" FontSize="11" Margin="0,2,0,-2" d:LayoutOverrides="Height" FontStretch="Normal" FontWeight="Normal" FontStyle="Normal" Visibility="Hidden" MouseLeftButtonUp="labelScrew_MouseLeftButtonUp"/>
+
+
+        <Label x:Name="labelStatusInfo" Content="Zeskanuj produkt!!" HorizontalContentAlignment="Center" Grid.Column="2" Margin="-224,3,24,0" Grid.Row="1" FontSize="20" Background="#FF0CA0ED" Grid.RowSpan="2"/>
+        <TextBox x:Name="textBoxTCP" Margin="25,5,5,9" Grid.Row="35" TextWrapping="Wrap" Text="" d:LayoutOverrides="VerticalAlignment"/>
+        <TextBox x:Name="textBoxRS" Margin="25,5,5,9" Grid.Row="35" Grid.Column="1" TextWrapping="Wrap" Text="" d:LayoutOverrides="VerticalAlignment"/>
+        <Label x:Name="labelTextTcpResponse" Content="TCP (192.168.1.100) odpowiedź:" Margin="25,5,0,0" Grid.Row="34" VerticalAlignment="Top" HorizontalAlignment="Left" FontWeight="Bold"/>
+        <Label x:Name="labelTextRsResponse" Content="RS232 odpowiedź:" Margin="25,5,0,0" Grid.Column="1"  Grid.Row="34" VerticalAlignment="Top" HorizontalAlignment="Left" FontWeight="Bold"/>
+        <Image x:Name="asd_png" Margin="67,40,0,0" Source="/asd.png" Stretch="Fill" Grid.Row="2" HorizontalAlignment="Left" VerticalAlignment="Top" Height="72" Width="241" Grid.RowSpan="3" Visibility="Hidden"/>
+        <Image x:Name="ChargerImage" Margin="74,26,75,2" Grid.RowSpan="12" Grid.Row="4" Stretch="Fill" Visibility="Hidden"/>
+        <Image x:Name="___jabilLogo_png" Margin="0,4,0,0" Grid.RowSpan="3" Grid.Row="29" Source="/jabilLogo.png" Stretch="Fill" HorizontalAlignment="Center" VerticalAlignment="Top" Width="340" Height="78"/>
+        <Label x:Name="labelProductNumber" Grid.Column="1" Content="" HorizontalAlignment="Left" Margin="4,0,0,0" Grid.Row="2" VerticalAlignment="Center" Height="38" Width="256" FontSize="16"/>
+        <Button x:Name="Download" Grid.Column="2" Content="Download" HorizontalAlignment="Left" Margin="304,4,0,0" Grid.Row="7" Click="Download_Click" Width="57" Height="17" VerticalAlignment="Top"/>
+        <Button x:Name="token" Grid.Column="2" Content="Token" HorizontalAlignment="Left" Margin="304,0,0,0" Grid.Row="5" VerticalAlignment="Center" Click="token_Click" Width="58"/>
+        <Button x:Name="Log" Grid.Column="2" Content="Log" HorizontalAlignment="Left" Margin="304,0,0,0" Grid.Row="6" VerticalAlignment="Top" Width="58" Click="Log_Click" Visibility="Hidden"/>
+        <Button x:Name="button1" Grid.Column="2" Content="Button" HorizontalAlignment="Left" Margin="278,0,0,0" Grid.Row="8" VerticalAlignment="Bottom" Height="44" Width="69" Click="button1_Click" Grid.RowSpan="3" Visibility="Hidden"/>
+        <Button x:Name="button2" Grid.Column="2" Content="OUTPUTTEST" HorizontalAlignment="Left" Margin="212,19,0,3" Grid.RowSpan="2" Grid.Row="8" Click="button2_Click" Width="159" Visibility="Visible"/>
+
+
+
+    </Grid>
+</Window>
+
